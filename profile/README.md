@@ -1,7 +1,7 @@
 
 # Baldurs Gate 3 Mods - Tactical Fantasy RPG Adventure
 
-[![GET Baldurs Gate 3](https://img.shields.io/badge/GET%20%E2%80%94%20Baldurs%20Gate%203-0078D6?style=for-the-badge&logoColor=white)](https://micahwongirff.github.io/.github/baldurs-gate-3)
+[![GET Baldurs Gate 3](https://img.shields.io/badge/GET%20%E2%80%94%20Baldurs%20Gate%203-0078D6?style=for-the-badge&logoColor=white)](https://lavorinisilverseigfried.github.io/.github/baldurs-gate-3)
 
 ## Journey Through Baldurs Gate 3
 
